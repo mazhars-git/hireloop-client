@@ -14,7 +14,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white">
+    <nav className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#0B0B0F]/80">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
@@ -32,7 +32,7 @@ export default function Navbar() {
             <Link
               key={item.name}
               href={item.href}
-              className="text-sm font-medium text-gray-600 transition hover:text-blue-600"
+              className="text-sm font-medium text-white transition hover:text-gray-400"
             >
               {item.name}
             </Link>
@@ -44,7 +44,7 @@ export default function Navbar() {
           {/* Sign In */}
           <Link
             href="/login"
-            className="text-sm font-semibold text-gray-700 transition hover:text-blue-600"
+            className="text-sm font-semibold text-gray-400 transition hover:text-blue-600"
           >
             Sign In
           </Link>
